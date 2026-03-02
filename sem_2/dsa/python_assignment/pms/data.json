@@ -1,0 +1,15 @@
+{
+    "148f40ef-87d8-44e5-afda-3e3da0fad0c5": {
+        "id": "148f40ef-87d8-44e5-afda-3e3da0fad0c5",
+        "name": "ghj",
+        "expenses": [
+            {
+                "id": "0b7670e6-5e51-4906-b2c4-f778208e436e",
+                "note": "hjkhsdj",
+                "date": "2026-03-02T13:12:32.943439",
+                "amount": 8908.0,
+                "receipted": true
+            }
+        ]
+    }
+}
